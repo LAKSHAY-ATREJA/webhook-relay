@@ -1,0 +1,18 @@
+{
+  "name": "webhook-relay",
+  "version": "0.1.0",
+  "description": "Receive, verify and reliably deliver webhooks: HMAC signatures, idempotency, retries with backoff, dead-letter queue, Prometheus metrics. TypeScript, zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Lakshay Atreja",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/index.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}
